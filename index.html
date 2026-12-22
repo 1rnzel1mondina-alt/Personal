@@ -1,116 +1,84 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Personal Profile | Arnzel Amondina</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Tech Day | DMMMSU-SLUC</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <header id="top">
-        <h1>Arnzel Amondina</h1>
-        <p>Computer Science Student and Aspiring Developer</p>
+  <header class="site-header" id="top">
+    <a class="brand" href="#top">Campus Tech Day</a>
 
-        <nav aria-label="Main navigation">
-            <ul>
-                <li><a href="#about">About Me</a></li>
-                <li><a href="#interests">Interests</a></li>
-                <li><a href="#schedule">Class Schedule</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#activities">Activities</a></li>
+        <li><a href="#schedule">Event Details</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
 
-    <main>
-        <section id="about">
-            <h2>About Me</h2>
-            <figure>
-                <img src="profile.jpg" alt="profile" width="240" height="240">
-                <figcaption>Arnzel Amondina</figcaption>
-            </figure>
-            <p>Hello! I am an Computer Science student who enjoys learning about computers, programming, and web development. I like solving problems and improving my skills through hands-on activities.</p>
-        </section>
+  <main>
+    <section class="hero" id="about">
+      <p class="eyebrow">DMMMSU-SLUC • Learn • Create • Connect</p>
+      <h1>Explore the Future at Campus Tech Day</h1>
+      <p class="hero-text">
+        Join fellow students for a day of coding, games, creativity, and technology.
+        Discover new interests and share your ideas with the campus community.
+      </p>
+      <a class="button" href="#activities">See the activities</a>
+    </section>
 
-        <section id="interests">
-            <h2>My Interests and Skills</h2>
-            <p>Here are some topics I enjoy exploring:</p>
-            <ul>
-                <li>HTML and web development</li>
-                <li>Java and Python programming</li>
-                <li>Computer networks</li>
-                <li>Creative projects and problem-solving</li>
-            </ul>
-        </section>
+    <section class="section" id="activities">
+      <p class="eyebrow">Get involved</p>
+      <h2>What’s happening?</h2>
+      <p class="section-intro">There’s something for every student to explore.</p>
 
-        <section id="schedule">
-            <h2>My Class Schedule</h2>
-            <table>
-                <caption>Sample Weekly Class Schedule</caption>
-                <thead>
-                    <tr>
-                        <th scope="col">Day</th>
-                        <th scope="col">Time</th>
-                        <th scope="col">Subject</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>Monday</td>
-                        <td>8:00 AM - 10:00 AM</td>
-                        <td>Web Development</td>
-                    </tr>
-                    <tr>
-                        <td>Wednesday</td>
-                        <td>10:00 AM - 12:00 PM</td>
-                        <td>Computer Networking</td>
-                    </tr>
-                    <tr>
-                        <td>Friday</td>
-                        <td>1:00 PM - 3:00 PM</td>
-                        <td>Programming</td>
-                    </tr>
-                </tbody>
-            </table>
-        </section>
+      <div class="card-grid">
+        <article class="card">
+          <span class="card-icon" aria-hidden="true">💻</span>
+          <h3>Coding Workshop</h3>
+          <p>Try beginner-friendly activities in web development and programming.</p>
+        </article>
 
-        <section id="contact">
-            <h2>Contact Me</h2>
-            <p>This form demonstrates HTML validation. It does not send messages.</p>
-            <form action="#" method="get">
-                <p>
-                    <label for="full-name">Full Name:</label><br>
-                    <input type="text" id="full-name" name="full-name" minlength="2" required>
-                </p>
-                <p>
-                    <label for="email">Email Address:</label><br>
-                    <input type="email" id="email" name="email" required>
-                </p>
-                <p>
-                    <label for="contact-date">Preferred Contact Date:</label><br>
-                    <input type="date" id="contact-date" name="contact-date" required>
-                </p>
-                <p>
-                    <label for="topic">Reason for Contact:</label><br>
-                    <select id="topic" name="topic" required>
-                        <option value="">Select a reason</option>
-                        <option value="school">School Project</option>
-                        <option value="question">Question</option>
-                        <option value="other">Other</option>
-                    </select>
-                </p>
-                <p>
-                    <label for="message">Your Message:</label><br>
-                    <textarea id="message" name="message" rows="5" cols="35" minlength="10" required></textarea>
-                </p>
-                <p>
-                    <button type="submit">Submit</button>
-                    <button type="reset">Clear</button>
-                </p>
-            </form>
-        </section>
-    </main>
+        <article class="card">
+          <span class="card-icon" aria-hidden="true">🎮</span>
+          <h3>Student Game Showcase</h3>
+          <p>See creative student game projects and meet the people who made them.</p>
+        </article>
 
-    <footer>
-        <p>&copy; 2026. All rights reserved.</p>
-    </footer>
+        <article class="card">
+          <span class="card-icon" aria-hidden="true">🤝</span>
+          <h3>Tech and Ideas Meetup</h3>
+          <p>Talk with other students, share ideas, and find inspiration for a project.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section event-section" id="schedule">
+      <p class="eyebrow">Plan your visit</p>
+      <h2>Event Details</h2>
+      <div class="event-details">
+        <p><strong>Date:</strong> To be announced</p>
+        <p><strong>Time:</strong> To be announced</p>
+        <p><strong>Venue:</strong> DMMMSU-SLUC campus</p>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <h2>Want to know more?</h2>
+      <p>Contact the event organizers for updates and participation details.</p>
+      <a class="button button-light" href="mailto:organizers@example.com">
+        Contact the organizers
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Campus Tech Day • DMMMSU-SLUC</p>
+    <a href="#top">Back to top</a>
+  </footer>
 </body>
 </html>
